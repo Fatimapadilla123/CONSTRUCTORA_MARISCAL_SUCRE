@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Constructora Mariscal Sucre - Alquiler de Maquinaria Pesada</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f4f4;
+            color: #333;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(90deg, #1e3a8a, #2563eb);
+            color: white;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 40px;
+        }
+
+        .logo {
+            font-size: 32px;
+            font-weight: bold;
+            color: #ffd700; /* Dorado */
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.5);
+        }
+
+        nav ul {
+            display: flex;
+            list-style: none;
+            gap: 20px;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        nav a:hover {
+            color: #ffd700;
+        }
+
+        .contact {
+            background: #ffd700;
+            color: black;
+            padding: 8px 15px;
+            border-radius: 10px;
+            font-weight: bold;
+        }
+
+        /* HERO */
+        .hero {
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)),
+            url('https://images.unsplash.com/photo-1581094794329-c8112a89af12?q=80&w=1200');
+            background-size: cover;
+            background-position: center;
+            height: 400px;
+            color: white;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 50px;
+            color: #ffd700;
+        }
+
+        .hero button {
+            background: #ffd700;
+            border: none;
+            padding: 15px 25px;
+            font-size: 18px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-weight: bold;
+        }
+
+        .hero button:hover {
+            background: #ffed4e;
+        }
+
+        /* MAQUINARIAS */
+        .maquinarias {
+            padding: 50px;
+            text-align: center;
+        }
+
+        .maquinarias h2 {
+            color: #1e3a8a;
+            margin-bottom: 40px;
+        }
+
+        .maquinaria-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .maquinaria-card {
+            background: white;
+            border-radius: 15px;
+            padding: 20px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+            transition: 0.3s;
+        }
+
+        .maquinaria-card:hover {
+            transform: scale(1.05);
+        }
+
+        .maquinaria-card img {
+            width: 100%;
+            border-radius: 10px;
+            height: 200px;
+            object-fit: cover;
+        }
+
+        .maquinaria-card h3 {
+            color: #0f172a;
+        }
+
+        .price {
+            color: #dc2626;
+            font-size: 22px;
+            font-weight: bold;
+        }
+
+        .maquinaria-card button {
+            background: #2563eb;
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .maquinaria-card button:hover {
+            background: #1d4ed8;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #0f172a;
+            color: white;
+            text-align: center;
+            padding: 20px;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <div class="logo">🏗️ Constructora Mariscal Sucre</div>
+        <nav>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Maquinarias</a></li>
+                <li><a href="#">Servicios</a></li>
+                <li><a href="#">Contacto</a></li>
+            </ul>
+        </nav>
+        <div class="contact">📞 Llamar Ahora</div>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+        <h1>Constructora Mariscal Sucre</h1>
+        <p>Alquiler de maquinaria pesada de calidad superior</p>
+        <button>Ver Maquinarias</button>
+    </section>
+
+    <!-- MAQUINARIAS -->
+    <section class="maquinarias">
+        <h2>Nuestras Maquinarias</h2>
+        <div class="maquinaria-grid">
+            <!-- MAQUINARIA 1 -->
+            <div class="maquinaria-card">
+                <img src="https://images.unsplash.com/photo-1504307651254-35680f356dfd?q=80&w=800" alt="Excavadora Amarilla">
+                <h3>Excavadora Hidráulica</h3>
+                <p>Excavadora amarilla nueva para excavaciones precisas.</p>
+                <p class="price">Bs 150 / hora</p>
+                <button>Alquilar Ahora</button>
+            </div>
+
+            <!-- MAQUINARIA 2 -->
+            <div class="maquinaria-card">
+                <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?q=80&w=800" alt="Bulldozer Amarillo">
+                <h3>Bulldozer</h3>
+                <p>Bulldozer amarillo nuevo para nivelación de terrenos.</p>
+                <p class="price">Bs 200 / hora</p>
+                <button>Alquilar Ahora</button>
+            </div>
+
+            <!-- MAQUINARIA 3 -->
+            <div class="maquinaria-card">
+                <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?q=80&w=800" alt="Grúa Amarilla">
+                <h3>Grúa Móvil</h3>
+                <p>Grúa amarilla nueva para levantamiento de cargas.</p>
+                <p class="price">Bs 250 / hora</p>
+                <button>Alquilar Ahora</button>
+            </div>
+
+            <!-- MAQUINARIA 4 -->
+            <div class="maquinaria-card">
+                <img src="https://images.unsplash.com/photo-1594736797933-d0401ba2fe65?q=80&w=800" alt="Retroexcavadora Amarilla">
+                <h3>Retroexcavadora</h3>
+                <p>Retroexcavadora amarilla nueva para trabajos versátiles.</p>
+                <p class="price">Bs 120 / hora</p>
+                <button>Alquilar Ahora</button>
+            </div>
+
+            <!-- MAQUINARIA 5 -->
+            <div class="maquinaria-card">
+                <img src="https://images.unsplash.com/photo-1605281317010-fe5ffe798166?q=80&w=800" alt="Cargador Frontal Amarillo">
+                <h3>Cargador Frontal</h3>
+                <p>Cargador frontal amarillo nuevo para carga y transporte.</p>
+                <p class="price">Bs 180 / hora</p>
+                <button>Alquilar Ahora</button>
+            </div>
+
+            <!-- MAQUINARIA 6 -->
+            <div class="maquinaria-card">
+                <img src="https://images.unsplash.com/photo-1558618047-3c8c76ca7d13?q=80&w=800" alt="Camión Volquete Amarillo">
+                <h3>Camión Volquete</h3>
+                <p>Camión volquete amarillo nuevo para transporte de materiales.</p>
+                <p class="price">Bs 220 / hora</p>
+                <button>Alquilar Ahora</button>
+            </div>
+
+            <!-- MAQUINARIA 7 -->
+            <div class="maquinaria-card">
+                <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?q=80&w=800" alt="Pavimentadora Amarilla">
+                <h3>Pavimentadora</h3>
+                <p>Pavimentadora amarilla nueva para carreteras.</p>
+                <p class="price">Bs 300 / hora</p>
+                <button>Alquilar Ahora</button>
+            </div>
+
+            <!-- MAQUINARIA 8 -->
+            <div class="maquinaria-card">
+                <img src="https://images.unsplash.com/photo-1581094794329-c8112a89af12?q=80&w=800" alt="Compactadora Amarilla">
+                <h3>Compactadora</h3>
+                <p>Compactadora amarilla nueva para compactación de suelos.</p>
+                <p class="price">Bs 140 / hora</p>
+                <button>Alquilar Ahora</button>
+            </div>
+
+            <!-- MAQUINARIA 9 -->
+            <div class="maquinaria-card">
+                <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?q=80&w=800" alt="Martillo Hidráulico Amarillo">
+                <h3>Martillo Hidráulico</h3>
+                <p>Martillo hidráulico amarillo nuevo para demolición.</p>
+                <p class="price">Bs 160 / hora</p>
+                <button>Alquilar Ahora</button>
+            </div>
+
+            <!-- MAQUINARIA 10 -->
+            <div class="maquinaria-card">
+                <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?q=80&w=800" alt="Plataforma Elevadora Amarilla">
+                <h3>Plataforma Elevadora</h3>
+                <p>Plataforma elevadora amarilla nueva para trabajos en altura.</p>
+                <p class="price">Bs 190 / hora</p>
+                <button>Alquilar Ahora</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Constructora Mariscal Sucre - Todos los derechos reservados</p>
+    </footer>
+</body>
+</html>
